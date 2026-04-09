@@ -1,0 +1,14 @@
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\bin\Debug\net10.0\FundamentosAlgoritmia.exe
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\bin\Debug\net10.0\FundamentosAlgoritmia.deps.json
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\bin\Debug\net10.0\FundamentosAlgoritmia.runtimeconfig.json
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\bin\Debug\net10.0\FundamentosAlgoritmia.dll
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\bin\Debug\net10.0\FundamentosAlgoritmia.pdb
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\obj\Debug\net10.0\FundamentosAlgoritmia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\obj\Debug\net10.0\FundamentosAlgoritmia.AssemblyInfoInputs.cache
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\obj\Debug\net10.0\FundamentosAlgoritmia.AssemblyInfo.cs
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\obj\Debug\net10.0\FundamentosAlgoritmia.csproj.CoreCompileInputs.cache
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\obj\Debug\net10.0\FundamentosAlgoritmia.dll
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\obj\Debug\net10.0\refint\FundamentosAlgoritmia.dll
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\obj\Debug\net10.0\FundamentosAlgoritmia.pdb
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\obj\Debug\net10.0\FundamentosAlgoritmia.genruntimeconfig.cache
+C:\Dev\UC00606\LingEstrut\ExerciciodeRevisão\FundamentosAlgoritmia\FundamentosAlgoritmia\obj\Debug\net10.0\ref\FundamentosAlgoritmia.dll
